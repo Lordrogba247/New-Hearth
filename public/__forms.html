@@ -1,0 +1,15 @@
+<!-- Static skeleton so Netlify's build bot can detect the contact form at
+     build time. This file is never rendered to users; the real UI is
+     src/components/ContactForm.jsx which posts here via fetch. -->
+<html>
+  <body>
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input name="name" />
+      <input name="email" />
+      <input name="phone" />
+      <textarea name="message"></textarea>
+      <input name="bot-field" />
+    </form>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Joiner shaping a wooden beam in the workshop">
+  <rect width="900" height="700" fill="#f1e9dd"/>
+  <rect width="900" height="700" fill="none"/>
+  <g transform="translate(0,420)">
+    <rect width="900" height="280" fill="#3f4a35"/>
+  </g>
+  <g transform="translate(160,260)">
+    <rect x="0" y="0" width="580" height="200" rx="10" fill="#b5573c"/>
+    <rect x="0" y="0" width="580" height="200" rx="10" fill="none" stroke="#954730" stroke-width="6"/>
+    <g stroke="#7a3520" stroke-width="3" opacity="0.5">
+      <path d="M40 40 h500"/>
+      <path d="M40 90 h500"/>
+      <path d="M40 140 h500"/>
+    </g>
+  </g>
+  <circle cx="450" cy="140" r="90" fill="#c9962f"/>
+  <circle cx="450" cy="140" r="60" fill="#e3bc6a"/>
+</svg>
