@@ -62,14 +62,18 @@ export default function Contact() {
           </div>
         </div>
 
-        {/* Map placeholder — swap the iframe src for a real Google Maps
-            embed URL once you have the business's exact map link. */}
-        <div className="contact-page__map" role="img" aria-label="Map placeholder showing shop location">
-          <div className="contact-page__map-overlay">
-            <strong>214 Millbrook Lane, Asheville, NC</strong>
-            <span>Swap this block for a live Google Maps embed</span>
-          </div>
-        </div>
+        <div className="contact-page__map">
+  <iframe
+    src="https://maps.google.com/maps?q=214%20Millbrook%20Lane%2C%20Asheville%2C%20NC&t=&z=15&ie=UTF8&iwloc=&output=embed"
+    width="100%"
+    height="100%"
+    style={{ border: 0 }}
+    allowFullScreen
+    loading="lazy"
+    referrerPolicy="no-referrer-when-downgrade"
+    title="214 Millbrook Lane, Asheville, NC"
+  />
+</div>
       </div>
     </section>
   )
